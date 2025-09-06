@@ -429,6 +429,7 @@ private:
     bool set_home(const Location& loc, bool lock) WARN_IF_UNUSED;
     bool far_from_EKF_origin(const Location& loc);
     void exit_mission();
+    float get_alt_rel() const WARN_IF_UNUSED;
     void set_origin(const Location& loc);
     bool ensure_ekf_origin();
     bool verify_loiter_unlimited();
